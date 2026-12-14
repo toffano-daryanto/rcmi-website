@@ -75,29 +75,56 @@ footer, .footer, .site-footer { background: #050505; border-top: 1px solid var(-
 .kicker::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 .kicker b { color: var(--red); font-weight: 600; }
 
-/* --- Colour fixes generated from style.css (light backgrounds and dark text) --- */
+/* --- Colour and type fixes generated from style.css --- */
+h1 { font-style: normal; text-transform: none; }
+h2 { font-style: normal; }
+.btn { font-style: normal; }
 .btn-amber:hover { background: #CBAE77; }
+.topnav a { font-style: normal; }
 .lang button[aria-pressed="true"] { background: var(--surface); }
-.steps li::before { background: var(--surface); }
+.scale-input output { font-style: normal; }
+.scale-tool figcaption strong { font-style: normal; }
+#landing h2 { text-transform: none; }
+.about-grid h3 { font-style: normal; }
+.steps li::before { background: var(--surface); font-style: normal; }
 .form input, .form textarea, .form select { background: var(--surface); }
+.tabs a { font-style: normal; }
+.item .ph-empty { font-style: normal; }
+.price { font-style: normal; }
+.event-date b { font-style: normal; }
+.event h3 { font-style: normal; }
+.hero .stats { font-style: normal; }
+.g-head h3 { font-style: normal; }
+.g-tile.broken::after { font-style: normal; }
+.fee .fee-amt { font-style: normal; }
 .search { background: var(--surface); }
-.r-no { background: var(--surface); }
+.r-no { background: var(--surface); font-style: normal; }
 .admin-box { background: rgba(186,155,97,.14); }
 .admin-box small { color: #D9BE86; }
 .chip-paid, .chip-reg { background: rgba(63,191,127,.16); }
 .chip-pending { background: rgba(186,155,97,.18); color: #D9BE86; }
 .chip-due { background: var(--primer); }
 .chip-overdue, .chip-rejected { background: rgba(214,16,43,.18); }
+.dues-now .fee-amt { font-style: normal; }
+.dues-sum .fee-amt { font-style: normal; }
 .qris img { background: var(--surface); }
 .qris-preview img { background: var(--surface); }
 .invite-note { background: rgba(63,191,127,.16); }
 .acct-opt { background: var(--surface); }
 .acct-opt:has(input:checked) { background: rgba(214,16,43,.10); }
+.acct-opt strong { font-style: normal; }
+.fin-tile b { font-style: normal; }
+.fin-pl h3, .fin-card h3, .fin-monthly h3 { font-style: normal; }
+.fin-table tr.sec td { font-style: normal; }
+.fin-table tr.net td { font-style: normal; }
 .fin-warn { background: rgba(186,155,97,.14); }
+.fin-warn h3 { font-style: normal; }
 @media print { body { background: var(--surface); } }
 .mem-sync-bar { background: rgba(186,155,97,.14); }
 .intent-note { background: rgba(186,155,97,.14); color: #D9BE86; }
+.post-empty { font-style: normal; }
 .post-dots i.on { background: var(--surface); }
+.ig-tile > span:not(.ig-hover) { font-style: normal; }
 .market-notice { background: rgba(186,155,97,.14); color: #D9BE86; }
 .listing-risk { background: rgba(186,155,97,.14); color: #D9BE86; }
 .lay-opt { background: var(--surface); }
@@ -119,7 +146,50 @@ footer, .footer, .site-footer { background: #050505; border-top: 1px solid var(-
 .dm-form textarea { background: var(--primer); }
 .dm-form textarea:focus { background: var(--surface); }
 .dm-photo.on { background: rgba(186,155,97,.14); }
+.hs-kicker { font-style: normal; }
+.hs h1, .hs h2 { text-transform: none; }
+.usp b { font-style: normal; }
+.cat b { font-style: normal; }
+.pc-empty { font-style: normal; }
+.pc-price { font-style: normal; }
+.promo b { font-style: normal; text-transform: none; }
+.foot h4 { font-style: normal; }
+.ig-txt b { font-style: normal; }
 .ig-card em { background: var(--surface); }
+.ct-top h1, .ct-head h1 { text-transform: none; }
 .ct-badge.ph-open { background: rgba(63,191,127,.16); color: #6FD49B; }
+.ct-soon h2 { text-transform: none; }
+.pod figcaption b { font-style: normal; text-transform: none; }
+.ct-home-t b { font-style: normal; text-transform: none; }
+.ct-regno b { font-style: normal; }
 .type-tag.founder { color: #D9BE86; }
 .ct-prizes li { background: var(--surface); color: var(--ink); }
+.ct-prizes li b { font-style: normal; }
+.usp .usp-scale { font-style: normal; }
+.usp li b { font-style: normal; }
+.pn-stats b { font-style: normal; }
+
+/* --- Fixes that must come after the generated rules --- */
+.lang button[aria-pressed="true"] { background: var(--ink); color: #080808; }
+.ig-card em { background: #fff; }
+.tt-card em { background: #fff; color: #010101; }
+
+/* Announcement ticker: quiet hairline strip instead of a red bar */
+.annc { background: #0B0B0D; color: #B9B5AC; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: .8rem; box-shadow: none; }
+
+/* Wider pages (fill the screen, like the reference) */
+#app, .gallery, .market, .shop-sec { max-width: 1320px; }
+.about, .join { max-width: 1260px; }
+
+/* Section headings: a red dash instead of livery stripes */
+#landing h2::before { width: 28px; height: 2px; background: var(--red); align-self: center; }
+
+/* Hero: thin red hairline instead of the red/white stripe */
+.hero { border-bottom: 1px solid var(--line); }
+
+/* Slider: deeper black fade, demo-style kicker ("— LABEL"), mixed-case headline, hairline bottom */
+.hs-slide { background: linear-gradient(90deg, rgba(8,8,8,.95) 0%, rgba(8,8,8,.7) 45%, rgba(8,8,8,.1) 100%), var(--bg, none) var(--pos, center) / cover no-repeat, #080808; }
+.hs-slide::after { height: 1px; background: var(--line); }
+.hs-kicker { background: none; color: var(--ink); padding: 0; font-style: normal; font-weight: 600; font-size: .7rem; letter-spacing: .14em; }
+.hs-kicker::before { content: ""; display: inline-block; width: 18px; height: 2px; background: var(--red); vertical-align: middle; margin-right: 10px; }
+.hs h1, .hs h2 { text-transform: none; font-size: clamp(2rem, 5vw, 3.8rem); line-height: 1.02; }
