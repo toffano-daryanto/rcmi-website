@@ -1,0 +1,28 @@
+name: Announce new site address (email)
+# One-off email to all active members about resincarmodel.com. Run "count" first, then "test", then "send".
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "count | test | send"
+        required: true
+        default: count
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
+      - name: Run
+        env:
+          SA_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          NOTIFY_TO: ${{ secrets.NOTIFY_TO }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          printf '%s' "$SA_JSON" > "$RUNNER_TEMP/sa.json"
+          cd functions && npm install --no-audit --no-fund --silent
+          SA_JSON_PATH="$RUNNER_TEMP/sa.json" node scripts/announce-address.js
