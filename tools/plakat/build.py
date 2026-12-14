@@ -51,7 +51,7 @@ html,body {{ margin:0; }}
 <div class="blk"><p class="pre">Presented to</p>
 <p class="name">[Winner Name]</p>
 <p class="photo">for the photo “[Photo title]”</p></div>
-<p class="msg">RCMI Photo Contest {YEAR} · Your best shot of a 1:64 model car<br>{DATE} · rcmi-website.web.app</p>
+<p class="msg">RCMI Photo Contest {YEAR} · Your best shot of a 1:64 model car<br>{DATE} · resincarmodel.com</p>
 <div class="bottom">
 <div class="div"><span>Sponsored by</span></div>
 <div class="row">{row(SPONSORS)}</div>
@@ -166,7 +166,7 @@ h1 span {{ color:#D6102B }}
 <div class="foot">
 <div class="sig"><i></i><b>[Name]</b>Founder, RCMI</div>
 <div class="sig"><i></i><b>[Name]</b>Head of the jury</div>
-<div class="meta">Registration no. [0000000]<br>{DATE}<br>rcmi-website.web.app</div>
+<div class="meta">Registration no. [0000000]<br>{DATE}<br>resincarmodel.com</div>
 </div>
 <div class="logos">
 <div class="grp"><small>Sponsored by</small>{sp}</div>
@@ -229,7 +229,7 @@ h1 span {{ color:#D6102B }}
 <p class="name">{name}</p>
 <p class="why">for your valued support as an <b>official sponsor</b> of the <b>RCMI Photo Contest {YEAR}</b>, helping our community celebrate the art of 1:64 model car photography. Thank you for being part of our journey.</p>
 </div></div>
-<footer class="foot"><b>Resin Car Model Indonesia</b><span>{DATE} · rcmi-website.web.app · @resincarmodelindonesia</span></footer>
+<footer class="foot"><b>Resin Car Model Indonesia</b><span>{DATE} · resincarmodel.com · @resincarmodelindonesia</span></footer>
 </div></body></html>'''
 for i, (f, name, shape) in enumerate(SPONSOR_FILES, 1):
     open(os.path.join(OUT, f"sponsor-{i}.html"), "w").write(sponsor_certificate(f, name, shape))

@@ -16,7 +16,7 @@ import { pushTo } from "./push.mjs";
 
 const { SA_JSON_PATH, GMAIL_USER, GMAIL_APP_PASSWORD } = process.env;
 const NOTIFY_TO = process.env.NOTIFY_TO || "";
-const SITE = "https://rcmi-website.web.app";
+const SITE = "https://resincarmodel.com";
 
 if (!SA_JSON_PATH || !GMAIL_USER || !GMAIL_APP_PASSWORD) {
   console.log("::notice::Email notifications are off: add the GMAIL_USER and GMAIL_APP_PASSWORD secrets.");

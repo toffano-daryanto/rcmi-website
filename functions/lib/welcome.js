@@ -2,7 +2,7 @@
 // It explains what RCMI is and what members get, and carries their virtual member card as a PNG
 // (same design as "My card" on the site), shown in the email and attached so they can save it.
 import { readFileSync } from "node:fs";
-const SITE = "https://rcmi-website.web.app";
+const SITE = "https://resincarmodel.com";
 const asset = (f) => new URL(`../assets/${f}`, import.meta.url);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const IDR = (n) => "Rp" + Number(n || 0).toLocaleString("id-ID");
@@ -108,7 +108,7 @@ export function welcomeHTML({ name, no, pay }) {
 
   ${h("Get started")}
   ${li([
-    `Sign in at <a href="${SITE}" style="color:#D6102B">rcmi-website.web.app</a> with the same Google account.`,
+    `Sign in at <a href="${SITE}" style="color:#D6102B">resincarmodel.com</a> with the same Google account.`,
     "Check your profile (city, Instagram) and add your first car to <i>My Collection</i>.",
     "Follow us on Instagram: <a href=\"https://instagram.com/resincarmodelindonesia\" style=\"color:#D6102B\">@resincarmodelindonesia</a>."
   ])}
@@ -135,7 +135,7 @@ export function welcomeHTML({ name, no, pay }) {
   ])}
   ${h("Mulai dari sini")}
   ${li([
-    `Masuk di <a href="${SITE}" style="color:#D6102B">rcmi-website.web.app</a> dengan akun Google yang sama.`,
+    `Masuk di <a href="${SITE}" style="color:#D6102B">resincarmodel.com</a> dengan akun Google yang sama.`,
     "Cek profilmu (kota, Instagram) dan tambahkan mobil pertamamu di <i>Koleksiku</i>.",
     "Follow Instagram kami: <a href=\"https://instagram.com/resincarmodelindonesia\" style=\"color:#D6102B\">@resincarmodelindonesia</a>."
   ])}

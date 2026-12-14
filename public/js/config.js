@@ -2,7 +2,8 @@
 // These values are public by design; firestore.rules protects the data.
 export const firebaseConfig = {
   apiKey: "AIzaSyCGjAefXgnG_O48Bp2gBRkbMHv0xQVjNuQ",
-  authDomain: "rcmi-website.firebaseapp.com",
+  // On resincarmodel.com, Google sign-in runs through our own domain (Cloudflare forwards /__/auth to Firebase).
+  authDomain: /(^|\.)resincarmodel\.com$/.test(location.hostname) ? "resincarmodel.com" : "rcmi-website.firebaseapp.com",
   projectId: "rcmi-website",
   storageBucket: "rcmi-website.firebasestorage.app",
   messagingSenderId: "109325988808",

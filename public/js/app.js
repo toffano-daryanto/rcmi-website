@@ -321,7 +321,7 @@ getRedirectResult(auth).catch(fail);
 
 /* ---------------- state + screens ---------------- */
 const state = { user: null, profile: null, tab: "collection", sub: "", carFilter: "mine", marketFilter: "all", cars: [], listings: [], events: [], roster: null, rosterPrivate: {}, siteUsers: {}, memberSearch: "" };
-// Keep the address clean: rcmi-website.web.app/#/… instead of …/index.html#/…
+// Keep the address clean: resincarmodel.com/#/… instead of …/index.html#/…
 if (/\/index\.html$/i.test(location.pathname)) history.replaceState(null, "", location.pathname.replace(/index\.html$/i, "") + location.search + location.hash);
 let unsubProfile = null;
 

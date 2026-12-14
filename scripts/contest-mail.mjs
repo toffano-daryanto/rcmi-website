@@ -12,7 +12,7 @@ import { getFirestore, FieldValue } from "firebase-admin/firestore";
 import nodemailer from "nodemailer";
 
 const { SA_JSON_PATH, GMAIL_USER, GMAIL_APP_PASSWORD } = process.env;
-const SITE = "https://rcmi-website.web.app";
+const SITE = "https://resincarmodel.com";
 if (!SA_JSON_PATH || !GMAIL_USER || !GMAIL_APP_PASSWORD) { console.log("Contest emails are off (no Gmail secrets)."); process.exit(0); }
 initializeApp({ credential: cert(JSON.parse(readFileSync(SA_JSON_PATH, "utf8"))) });
 const db = getFirestore();

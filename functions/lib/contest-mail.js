@@ -1,6 +1,6 @@
 // Contest registration confirmation email ("you're registered", with the 7-digit number). Same as scripts/contest-mail.mjs.
 import { FieldValue } from "firebase-admin/firestore";
-const SITE = "https://rcmi-website.web.app";
+const SITE = "https://resincarmodel.com";
 
 export async function contestMail(db, mail, cfg) {
   const { GMAIL_USER } = cfg;

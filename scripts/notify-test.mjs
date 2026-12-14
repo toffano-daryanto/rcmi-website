@@ -26,7 +26,7 @@ await mail.sendMail({ from: `"RCMI website" <${GMAIL_USER}>`, to: GMAIL_USER, bc
     <h2 style="margin:0 0 8px">RCMI website</h2>
     <p>This is a test. Email notifications are working 🎉</p>
     <p style="color:#555">From now on you'll get an email here for new sign-ups, payment proofs, contact messages, delete requests and reported chats. Members get their own emails for comments, replies, messages and likes.</p>
-    <p><a href="https://rcmi-website.web.app/#/admin" style="background:#D6102B;color:#fff;padding:10px 16px;border-radius:6px;text-decoration:none;font-weight:bold">Open the Admin page</a></p></div>` });
+    <p><a href="https://resincarmodel.com/#/admin" style="background:#D6102B;color:#fff;padding:10px 16px;border-radius:6px;text-decoration:none;font-weight:bold">Open the Admin page</a></p></div>` });
 console.log("::notice::Test email sent.");
 const adminIds = (await db.collection("users").where("role", "==", "admin").get()).docs.filter(d => d.data().status === "approved").map(d => d.id);
 const r = await pushTo(db, adminIds, { title: "RCMI: test notification ✅", body: "Phone notifications are working 🎉", link: "/#/admin", tag: "rcmi-test" });

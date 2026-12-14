@@ -2,7 +2,7 @@
 // contest news, unread private messages): email + phone push. Same content as scripts/user-notify.mjs.
 import { Timestamp } from "firebase-admin/firestore";
 import { pushTo, plain } from "./push.js";
-const SITE = "https://rcmi-website.web.app";
+const SITE = "https://resincarmodel.com";
 
 export async function userNotify(db, mail, cfg) {
   const { GMAIL_USER } = cfg;

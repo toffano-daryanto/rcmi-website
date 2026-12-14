@@ -4,6 +4,7 @@ const FIREBASE = "https://rcmi-website.firebaseapp.com";
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.hostname === "www.resincarmodel.com") { url.hostname = "resincarmodel.com"; return Response.redirect(url.toString(), 301); }
     if (url.pathname.startsWith("/__/auth/") || url.pathname.startsWith("/__/firebase/")) {
       return fetch(new Request(FIREBASE + url.pathname + url.search, request));
     }

@@ -2,7 +2,7 @@
 // Same email as scripts/notify.mjs; called instantly by the cloud function (and by the 5-minute backup).
 import { Timestamp } from "firebase-admin/firestore";
 import { pushTo } from "./push.js";
-const SITE = "https://rcmi-website.web.app";
+const SITE = "https://resincarmodel.com";
 
 export async function adminNotify(db, mail, cfg) {
   const { GMAIL_USER, NOTIFY_TO = "" } = cfg;

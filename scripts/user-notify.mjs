@@ -14,7 +14,7 @@ import nodemailer from "nodemailer";
 import { pushTo, plain } from "./push.mjs";
 
 const { SA_JSON_PATH, GMAIL_USER, GMAIL_APP_PASSWORD } = process.env;
-const SITE = "https://rcmi-website.web.app";
+const SITE = "https://resincarmodel.com";
 const EMAIL = !!(GMAIL_USER && GMAIL_APP_PASSWORD);   // phone push still works without the Gmail secrets
 
 initializeApp({ credential: cert(JSON.parse(readFileSync(SA_JSON_PATH, "utf8"))) });
