@@ -18,10 +18,11 @@ body { background: #060607; }
 body::before {
   content: ""; position: fixed; inset: -20vmax; z-index: -1; pointer-events: none;
   background:
-    radial-gradient(38vmax 30vmax at 18% 22%, rgba(214,16,43,.34), transparent 65%),
-    radial-gradient(34vmax 28vmax at 82% 30%, rgba(186,155,97,.26), transparent 65%),
-    radial-gradient(40vmax 34vmax at 60% 85%, rgba(70,110,170,.22), transparent 65%),
-    radial-gradient(30vmax 24vmax at 10% 90%, rgba(186,155,97,.14), transparent 65%);
+    radial-gradient(34vmax 28vmax at 14% 20%, rgba(214,16,43,.55), transparent 62%),
+    radial-gradient(30vmax 26vmax at 86% 26%, rgba(196,160,96,.45), transparent 62%),
+    radial-gradient(38vmax 30vmax at 62% 78%, rgba(60,105,190,.40), transparent 62%),
+    radial-gradient(26vmax 22vmax at 8% 88%, rgba(196,160,96,.30), transparent 62%),
+    radial-gradient(22vmax 18vmax at 45% 45%, rgba(214,16,43,.18), transparent 62%);
   filter: blur(10px);
   animation: lg-drift 28s ease-in-out infinite alternate;
 }
@@ -35,7 +36,7 @@ main, #main, .shop-sec, #landing { background: transparent; }
 /* Glass panels and cards */
 .scale-tool, .panel, .item, .event, .row, .panel-flat, dialog, .fee, .r-item, .dues-now, .dues-how, .dues-sum,
 .acct-opt, .fin-tile, .contact-form, .contact-signin, .contact-done, .msg, .bell-panel, .choose-opt, .post,
-.lay-opt, .market-rules, .act-item, .dm-layout, .dm-msg, .dm-form, .usp, .cat, .pcard, .ct-item, .ct-steps li,
+.lay-opt, .market-rules, .act-item, .dm-layout, .dm-msg, .dm-form, .usp li, .cat, .pcard, .ct-item, .ct-steps li,
 .ct-info details, .ct-card, .pod, .ct-spots, .ct-prizes li, .ct-sponsors, .ct-follow a, .pn-stats div {
   background: var(--glass) !important;
   -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
@@ -83,3 +84,5 @@ dialog::backdrop { background: rgba(0,0,0,.45); -webkit-backdrop-filter: blur(6p
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   :root { --glass: linear-gradient(145deg, rgba(40,40,46,.92), rgba(24,24,28,.92)); }
 }
+
+.usp { background: transparent !important; box-shadow: none !important; border: 0 !important; }
