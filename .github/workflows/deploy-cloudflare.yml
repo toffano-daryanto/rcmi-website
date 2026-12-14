@@ -1,0 +1,32 @@
+name: Deploy to Cloudflare
+
+# On every push to main: deploys the website files to Cloudflare Workers (static assets).
+# Needs two repo secrets: CLOUDFLARE_API_TOKEN (template "Edit Cloudflare Workers") and CLOUDFLARE_ACCOUNT_ID.
+# Skips quietly until both are set. Firebase (login, database, functions) is deployed by the other workflows.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Stamp a fresh version on CSS/JS links
+        run: sh scripts/bump-version.sh
+      - name: Deploy to Cloudflare
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "Cloudflare secrets not set — skipping deploy."
+            exit 0
+          fi
+          npx --yes wrangler@4 deploy 2>&1 | grep -v -i "token" | tee deploy.txt
+          grep -o "https://[^ ]*workers.dev" deploy.txt | head -1 || true

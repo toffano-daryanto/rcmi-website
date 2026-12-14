@@ -7,7 +7,8 @@
     "public": "public",
     "ignore": [
       "firebase.json",
-      "**/.*"
+      "**/.*",
+      "_headers"
     ],
     "cleanUrls": true,
     "trailingSlash": false,

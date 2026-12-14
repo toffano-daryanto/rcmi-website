@@ -1,0 +1,14 @@
+// Cloudflare Workers hosting for the RCMI site (static files in public/ + a tiny worker).
+// Deployed by .github/workflows/deploy-cloudflare.yml. Firebase still runs login, database and functions.
+{
+  "name": "rcmi-website",
+  "main": "cloudflare/worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/__/*"]
+  }
+}
