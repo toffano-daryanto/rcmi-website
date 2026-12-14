@@ -1,0 +1,125 @@
+/* RCMI "Garage" theme — near-black, wide Unbounded headlines, muted gold + RCMI red accents,
+   numbered editorial labels and thin rules. Loaded after style.css and overrides it.
+   The member card (.mcard) keeps its pearl design. */
+:root {
+  --paper: #080808;
+  --surface: #111113;
+  --primer: #19191C;
+  --ink: #EDEAE3;
+  --muted: #8F8C85;
+  --line: #26262A;
+  --navy: #0B0B0D;
+  --navy-2: #151518;
+  --yellow: #BA9B61;
+  --gold: #BA9B61;
+  --good: #4CC98A;
+  --danger: #FF4D5E;
+  --font: "Manrope", system-ui, sans-serif;
+  --display: "Unbounded", system-ui, sans-serif;
+  --radius-m: 10px;
+  color-scheme: dark;
+}
+body { background: var(--paper); color: var(--ink); font-size: 16px; }
+::selection { background: var(--gold); color: #080808; }
+
+/* Headlines: wide, heavy, upright — no italics or all-caps */
+h1, h2, h3 { font-family: var(--display); font-style: normal; text-transform: none; letter-spacing: -0.025em; }
+h1 { font-size: clamp(2.1rem, 5.2vw, 4.4rem); font-weight: 700; line-height: 1.02; }
+h2 { font-size: clamp(1.4rem, 2.6vw, 2.1rem); font-weight: 700; }
+h3 { font-size: 1.05rem; font-weight: 600; letter-spacing: -0.01em; }
+h1 em, h2 em, h1 .gold, h2 .gold { font-style: normal; color: var(--gold); }
+a { color: var(--gold); }
+
+/* Buttons: pills, outline by default, red for the main action */
+.btn { font-family: var(--display); font-style: normal; font-weight: 600; font-size: .82rem; letter-spacing: 0; border-radius: 999px; padding: .75em 1.5em; }
+.btn-lg { font-size: .95rem; }
+.btn-sm { font-size: .74rem; }
+.btn-amber { background: var(--gold); color: #0B0B0D; }
+.btn-amber:hover { background: #CBAE77; }
+.btn-mat { background: var(--red); color: #fff; }
+.btn-ghost { color: var(--ink); box-shadow: inset 0 0 0 1px #3A3A40; }
+.btn-ghost:hover { box-shadow: inset 0 0 0 1px var(--gold); color: var(--gold); }
+.btn-ghost::after { content: " ↗"; color: var(--red); }
+
+/* Top bar: black with a hairline, no stripes */
+.topbar { background: rgba(8,8,8,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); padding: 14px 28px; }
+.topnav a { font-family: var(--display); font-style: normal; font-weight: 500; font-size: .78rem; opacity: .8; }
+.topnav a:hover, .topnav a[aria-current="page"], .topnav a.on { color: var(--gold); opacity: 1; }
+.lang { box-shadow: inset 0 0 0 1px #3A3A40; border-radius: 999px; }
+.lang button[aria-pressed="true"] { background: var(--ink); color: #080808; }
+.user-chip img { border-color: var(--line); }
+.banner { background: var(--gold); color: #080808; }
+
+/* Hero: black stage, no livery stripes */
+.hero, .pitlane { background: var(--paper); }
+.hero::before { background: radial-gradient(60% 70% at 75% 40%, rgba(214,16,43,.16), transparent 70%); opacity: 1; }
+.hero .lead { color: #B9B5AC; opacity: 1; }
+.scale-tool { background: var(--surface); color: var(--ink); border-top: 0; box-shadow: 0 0 0 1px var(--line); }
+.ruler-ticks { background-image: repeating-linear-gradient(90deg, var(--ink) 0 1px, transparent 1px 10%), repeating-linear-gradient(90deg, rgba(237,234,227,.4) 0 1px, transparent 1px 2%); }
+
+/* Cards, panels and inputs: dark surfaces with hairline borders */
+.form input, .form textarea, .form select, .search { background: var(--primer); color: var(--ink); border-color: #2E2E33; }
+.form input::placeholder, .form textarea::placeholder, .search::placeholder { color: #6E6B65; }
+.form input:focus, .form textarea:focus, .form select:focus, .search:focus { border-color: var(--gold); outline: none; }
+:focus-visible { outline-color: var(--gold); }
+dialog, .modal, .sheet { background: var(--surface); color: var(--ink); }
+dialog::backdrop { background: rgba(0,0,0,.7); }
+table th { color: var(--muted); }
+hr { border-color: var(--line); }
+
+/* Footer */
+footer, .footer, .site-footer { background: #050505; border-top: 1px solid var(--line); }
+
+/* Editorial section labels: "01 — TITLE ——————" (add class="kicker" or data-no to a heading) */
+.kicker { display: flex; align-items: center; gap: 12px; font-family: var(--display); font-size: .68rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.kicker::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.kicker b { color: var(--red); font-weight: 600; }
+
+/* --- Colour fixes generated from style.css (light backgrounds and dark text) --- */
+.btn-amber:hover { background: #CBAE77; }
+.lang button[aria-pressed="true"] { background: var(--surface); }
+.steps li::before { background: var(--surface); }
+.form input, .form textarea, .form select { background: var(--surface); }
+.search { background: var(--surface); }
+.r-no { background: var(--surface); }
+.admin-box { background: rgba(186,155,97,.14); }
+.admin-box small { color: #D9BE86; }
+.chip-paid, .chip-reg { background: rgba(63,191,127,.16); }
+.chip-pending { background: rgba(186,155,97,.18); color: #D9BE86; }
+.chip-due { background: var(--primer); }
+.chip-overdue, .chip-rejected { background: rgba(214,16,43,.18); }
+.qris img { background: var(--surface); }
+.qris-preview img { background: var(--surface); }
+.invite-note { background: rgba(63,191,127,.16); }
+.acct-opt { background: var(--surface); }
+.acct-opt:has(input:checked) { background: rgba(214,16,43,.10); }
+.fin-warn { background: rgba(186,155,97,.14); }
+@media print { body { background: var(--surface); } }
+.mem-sync-bar { background: rgba(186,155,97,.14); }
+.intent-note { background: rgba(186,155,97,.14); color: #D9BE86; }
+.post-dots i.on { background: var(--surface); }
+.market-notice { background: rgba(186,155,97,.14); color: #D9BE86; }
+.listing-risk { background: rgba(186,155,97,.14); color: #D9BE86; }
+.lay-opt { background: var(--surface); }
+.lay-opt i { background: #3A3A40; }
+.lay-stage { background: var(--primer); }
+.lay-empty { background: var(--primer); }
+.post-nav { background: rgba(17,17,19,.85); color: var(--ink); }
+.mod-note { background: rgba(214,16,43,.16); color: #FF8A96; }
+.cmt-at { color: #8DB8FF; }
+.hashtag { color: #8DB8FF; }
+.sold-note { background: rgba(63,191,127,.16); color: #6FD49B; }
+.war-opts { background: rgba(186,155,97,.14); }
+.addr-banner { background: rgba(186,155,97,.14); color: #D9BE86; }
+.l-stock { background: rgba(186,155,97,.14); }
+.act-claim { background: rgba(186,155,97,.14); }
+.rep-badge { color: #D9BE86; background: rgba(186,155,97,.14); }
+.dm-msgs { background: var(--primer); }
+.dm-msg { background: var(--surface); }
+.dm-form textarea { background: var(--primer); }
+.dm-form textarea:focus { background: var(--surface); }
+.dm-photo.on { background: rgba(186,155,97,.14); }
+.ig-card em { background: var(--surface); }
+.ct-badge.ph-open { background: rgba(63,191,127,.16); color: #6FD49B; }
+.type-tag.founder { color: #D9BE86; }
+.ct-prizes li { background: var(--surface); color: var(--ink); }
