@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
   <title>RCMI — Resin Car Model Indonesia</title>
   <meta name="description" content="Komunitas kolektor dan pembuat model mobil resin skala 1:64 di Indonesia.">
-  <meta name="theme-color" content="#12141C">
+  <meta name="theme-color" content="#080808">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,600;1,700;1,800&family=Barlow:wght@400;500;600;700&family=Noto+Serif:wght@700&family=Unbounded:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=1797252211">
-  <!-- "Garage" dark theme: being tested — switched on with ?theme=garage (off again with ?theme=classic). -->
-  <link rel="stylesheet" href="/css/theme-garage.css?v=1797252211" id="theme-garage" media="not all">
-  <script>try{var t=new URLSearchParams(location.search).get("theme");if(t)localStorage.setItem("rcmi-theme",t);if(localStorage.getItem("rcmi-theme")==="garage")document.getElementById("theme-garage").media="all"}catch(e){}</script>
+  <link rel="stylesheet" href="/css/style.css?v=1797252346">
+  <!-- "Garage" dark theme (default). ?theme=classic shows the old light livery look in this browser; ?theme=garage switches back. -->
+  <link rel="stylesheet" href="/css/theme-garage.css?v=1797252346" id="theme-garage">
+  <script>try{var t=new URLSearchParams(location.search).get("theme");if(t)localStorage.setItem("rcmi-theme",t);if(localStorage.getItem("rcmi-theme")==="classic")document.getElementById("theme-garage").media="not all"}catch(e){}</script>
   <link rel="icon" type="image/png" href="/img/icon-64.png">
   <link rel="apple-touch-icon" href="/img/icon-192.png">
   <link rel="manifest" href="/manifest.webmanifest">
@@ -619,6 +619,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script type="module" src="/js/app.js?v=1797252211"></script>
+  <script type="module" src="/js/app.js?v=1797252346"></script>
 </body>
 </html>
