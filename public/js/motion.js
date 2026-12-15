@@ -8,14 +8,17 @@
   if (reduce) return;
   const root = document.documentElement;
   root.classList.add("motion");
-  const CAR = `<svg viewBox="0 0 44 22" aria-hidden="true">
-    <rect x="1" y="4" width="4" height="14" rx="1" fill="#1b1b1e"/>
-    <rect x="8" y="0.5" width="8" height="5" rx="1.5" fill="#0d0d0f"/><rect x="8" y="16.5" width="8" height="5" rx="1.5" fill="#0d0d0f"/>
-    <rect x="28" y="1" width="7" height="4.5" rx="1.5" fill="#0d0d0f"/><rect x="28" y="16.5" width="7" height="4.5" rx="1.5" fill="#0d0d0f"/>
-    <path d="M4 8h6l4-2.5h13l5 2.5h6c2.6 0 4 1.3 4 3s-1.4 3-4 3h-6l-5 2.5H14L10 14H4z" fill="#D6102B"/>
-    <path d="M14 11h22" stroke="#BA9B61" stroke-width="1.2"/>
-    <ellipse cx="21" cy="11" rx="4.2" ry="2.3" fill="#0d0d0f"/>
-    <rect x="39.5" y="3" width="3" height="16" rx="1" fill="#D6102B"/>
+  const CAR = `<svg viewBox="0 0 48 24" aria-hidden="true">
+    <rect x="9" y="0.6" width="7" height="4" rx="1.4" fill="#0d0d0f"/><rect x="9" y="19.4" width="7" height="4" rx="1.4" fill="#0d0d0f"/>
+    <rect x="32" y="1.2" width="6.5" height="3.6" rx="1.4" fill="#0d0d0f"/><rect x="32" y="19.2" width="6.5" height="3.6" rx="1.4" fill="#0d0d0f"/>
+    <path d="M4 5.2Q4 3.4 6 3.4H31Q40 3.8 44.5 8Q46.6 10 46.6 12T44.5 16Q40 20.2 31 20.6H6Q4 20.6 4 18.8Z" fill="#D6102B"/>
+    <path d="M7 6.5h11M7 8.5h11M7 10.5h11M7 13.5h11M7 15.5h11M7 17.5h11" stroke="#8E0A1C" stroke-width=".8"/>
+    <rect x="18.5" y="6.4" width="7" height="11.2" rx="1.6" fill="#B30D24"/>
+    <path d="M25.5 6.6L32.5 7.6Q34.4 12 32.5 16.4L25.5 17.4Q24.4 12 25.5 6.6Z" fill="#101013"/>
+    <path d="M20 4.1h5M20 19.9h5" stroke="#101013" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M42.2 7.4l2 1.6M42.2 16.6l2-1.6" stroke="#101013" stroke-width="1.1" stroke-linecap="round"/>
+    <rect x="0.6" y="2.2" width="3.4" height="19.6" rx="1" fill="#141416"/>
+    <rect x="0.6" y="2.2" width="3.4" height="2.2" rx=".8" fill="#D6102B"/><rect x="0.6" y="19.6" width="3.4" height="2.2" rx=".8" fill="#D6102B"/>
   </svg>`;
   const el = (cls, html) => { const d = document.createElement("div"); d.className = cls; if (html) d.innerHTML = html; return d; };
 
