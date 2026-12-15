@@ -275,6 +275,17 @@ service cloud.firestore {
       allow read, write: if admin();
     }
 
+    // ---------- Website visit counter ----------
+    // One document per day (analytics/YYYY-MM-DD) with plain counters. Every visitor's browser may add to
+    // the counts; only admins can read them. No names, emails or IDs are stored.
+    match /analytics/{day} {
+      function anKeys() { return ['views','visits','uniques','members','pages','countries','devices','sources']; }
+      allow read: if admin();
+      allow create, update: if day.matches('^20[0-9]{2}-[0-1][0-9]-[0-3][0-9]$')
+        && request.resource.data.keys().hasOnly(anKeys())
+        && request.resource.data.size() <= 8;
+    }
+
     // ---------- Monthly dues ----------
     // Payment settings (bank account, amount, due day) — members read, admins edit.
     match /settings/{id} {

@@ -6,14 +6,14 @@ import {
 import {
   getFirestore, doc, getDoc, setDoc, updateDoc, deleteDoc, addDoc, collection, query, where,
   orderBy, limit, getDocs, onSnapshot, serverTimestamp, runTransaction, Timestamp, writeBatch,
-  startAfter, arrayUnion, arrayRemove, getCountFromServer
+  startAfter, arrayUnion, arrayRemove, getCountFromServer, increment
 } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-firestore.js";
-import { firebaseConfig, uploadUrl } from "./config.js?v=1797319869";
+import { firebaseConfig, uploadUrl } from "./config.js?v=1797320017";
 import { t, getLang, setLang, applyStatic } from "./i18n.js?v=1797250469";
-import { GALLERY } from "./gallery-data.js?v=1797319869";
-import { SEED_EVENTS } from "./seed-events.js?v=1797319869";
-import { parseLedgerCSV, parseLedgerTable, buildPL, balanceIssues } from "./finance.js?v=1797319869";
-import { parseMemberSheets, phoneKey as sheetPhoneKey } from "./members-sync.js?v=1797319869";
+import { GALLERY } from "./gallery-data.js?v=1797320017";
+import { SEED_EVENTS } from "./seed-events.js?v=1797320017";
+import { parseLedgerCSV, parseLedgerTable, buildPL, balanceIssues } from "./finance.js?v=1797320017";
+import { parseMemberSheets, phoneKey as sheetPhoneKey } from "./members-sync.js?v=1797320017";
 
 /* ---------------- helpers ---------------- */
 const $ = (s, r = document) => r.querySelector(s);
@@ -257,6 +257,68 @@ if (!configured) {
 const fbApp = initializeApp(firebaseConfig);
 const auth = getAuth(fbApp);
 const db = getFirestore(fbApp);
+
+/* ---------------- RCMI visit counter (shown to admins under Admin › Website visits) ----------------
+   One document per day (WIB) in analytics/{YYYY-MM-DD} with simple counters — no names, no IDs, no cookies. */
+const anDay = () => new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
+const anOn = !navigator.webdriver && /(^|\.)resincarmodel\.com$/.test(location.hostname);
+const anPage = () => (location.hash.replace(/^#\/?/, "").split(/[/?]/)[0].toLowerCase().replace(/[^a-z-]/g, "").slice(0, 20)) || "home";
+const anBump = (data) => { if (!anOn) return; setDoc(doc(db, "analytics", anDay()), data, { merge: true }).catch(() => {}); };
+const anStore = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } };
+const anSess = (k) => { try { if (sessionStorage.getItem(k)) return false; sessionStorage.setItem(k, "1"); return true; } catch (e) { return false; } };
+async function anVisit() {
+  if (!anOn) return;
+  const day = anDay();
+  const data = { views: increment(1), pages: { [anPage()]: increment(1) } };
+  if (anSess("rcmi-an-visit-" + day)) {
+    data.visits = increment(1);
+    if (anStore("rcmi-an-day") !== day) { anStore("rcmi-an-day", day); data.uniques = increment(1); }
+    const w = Math.min(screen.width, innerWidth);
+    data.devices = { [/iPad|Tablet/i.test(navigator.userAgent) || (w >= 700 && w < 1024 && "ontouchstart" in window) ? "tablet" : w < 700 ? "mobile" : "desktop"]: increment(1) };
+    let src = "direct";
+    try { const r = document.referrer && new URL(document.referrer).hostname.replace(/^www\./, ""); if (r && !/resincarmodel\.com$|rcmi-website\.(web|firebaseapp)\.app$/.test(r)) src = r.replace(/^(l|lm|m)\./, "").replace(/\./g, "_").slice(0, 40); } catch (e) {}
+    data.sources = { [src]: increment(1) };
+    try { const g = await fetch("/__/geo", { cache: "no-store" }).then(r => r.json()); if (/^[A-Z]{2}$/.test(g.c || "")) data.countries = { [g.c]: increment(1) }; } catch (e) {}
+  }
+  anBump(data);
+}
+let anLast = "";
+const anRoute = () => { const p = anPage(); if (p === anLast) return; anLast = p; anVisit(); };
+addEventListener("hashchange", anRoute);
+setTimeout(anRoute, 0);
+// Members who are signed in: counted once per browser per day
+function anMember() { if (anOn && anStore("rcmi-an-mem") !== anDay()) { anStore("rcmi-an-mem", anDay()); anBump({ members: increment(1) }); } }
+
+async function loadAnalytics(days) {
+  const box = $("#admin-analytics"); if (!box || !isAdmin()) return;
+  days = days || +(box.dataset.days || 7); box.dataset.days = days;
+  const keys = []; for (let i = days - 1; i >= 0; i--) keys.push(new Date(Date.now() + 7 * 3600e3 - i * 864e5).toISOString().slice(0, 10));
+  let docs;
+  try { docs = await Promise.all(keys.map(k => getDoc(doc(db, "analytics", k)))); } catch (e) { box.innerHTML = `<p class="muted">${t("an_none")}</p>`; return; }
+  const rows = docs.map((d, i) => ({ day: keys[i], ...(d.exists() ? d.data() : {}) }));
+  const sum = (f) => rows.reduce((a, r) => a + (r[f] || 0), 0);
+  const merge = (f) => { const m = {}; rows.forEach(r => Object.entries(r[f] || {}).forEach(([k, v]) => { m[k] = (m[k] || 0) + v; })); return Object.entries(m).sort((a, b) => b[1] - a[1]); };
+  const flag = (cc) => cc.replace(/./g, ch => String.fromCodePoint(127397 + ch.charCodeAt(0)));
+  let cname; try { cname = new Intl.DisplayNames([getLang() === "id" ? "id" : "en"], { type: "region" }); } catch (e) {}
+  const label = { pages: (k) => t("an_p_" + k) !== "an_p_" + k ? t("an_p_" + k) : k, countries: (k) => `${flag(k)} ${cname ? cname.of(k) : k}`, devices: (k) => t("an_d_" + k), sources: (k) => k === "direct" ? t("an_direct") : k.replace(/_/g, ".") };
+  const list = (f, title) => { const e = merge(f).slice(0, 8); const top = e[0]?.[1] || 1;
+    return `<div class="an-list"><h3>${title}</h3>${e.length ? e.map(([k, v]) => `<div class="an-row"><span>${esc(label[f](k))}</span><b>${v}</b><i style="width:${Math.max(4, v / top * 100)}%"></i></div>`).join("") : `<p class="muted">—</p>`}</div>`; };
+  const maxV = Math.max(1, ...rows.map(r => r.visits || 0));
+  const short = (k) => new Date(k + "T00:00:00").toLocaleDateString(locale(), days > 7 ? { day: "numeric" } : { weekday: "short", day: "numeric" });
+  box.innerHTML = `
+    <div class="an-head"><div class="seg" role="group">${[7, 30].map(n => `<button type="button" data-an-days="${n}" aria-pressed="${n === days}">${t("an_" + n)}</button>`).join("")}</div>
+      <small class="muted">${t("an_note")}</small></div>
+    <div class="pn-stats an-tiles">
+      <div><b>${sum("visits")}</b><span>${t("an_visits")}</span></div>
+      <div><b>${sum("uniques")}</b><span>${t("an_uniques")}</span></div>
+      <div><b>${sum("views")}</b><span>${t("an_views")}</span></div>
+      <div><b>${sum("members")}</b><span>${t("an_members")}</span></div>
+    </div>
+    <h3>${t("an_daily")}</h3>
+    <div class="an-bars">${rows.map(r => `<div title="${esc(r.day)}: ${r.visits || 0}"><i style="height:${(r.visits || 0) / maxV * 100}%"></i><b>${r.visits || ""}</b><span>${esc(short(r.day))}</span></div>`).join("")}</div>
+    ${sum("views") ? `<div class="an-grid">${list("pages", t("an_pages"))}${list("countries", t("an_countries"))}${list("devices", t("an_devices"))}${list("sources", t("an_sources"))}</div>` : `<p class="muted">${t("an_none")}</p>`}`;
+}
+document.addEventListener("click", (e) => { const b = e.target.closest("[data-an-days]"); if (b) loadAnalytics(+b.dataset.anDays); });
 
 // Home page member count: public/stats is kept up to date by admins' member syncs and approvals.
 let publicStats = null;
@@ -613,6 +675,7 @@ onAuthStateChanged(auth, (user) => {
   if (unsubProfile) { unsubProfile(); unsubProfile = null; }
   $("#user-chip").hidden = !user;
   if (!user) { state.profile = null; state.gate = null; stopNotifs(); render(); return; }
+  anMember();
   state.listingsLoaded = false; state.feedLoaded = false;
   $("#user-avatar").src = user.photoURL || "";
   $("#user-avatar").hidden = !user.photoURL;
@@ -3434,6 +3497,7 @@ async function loadAdmin() {
   $("#view-admin").classList.toggle("mod-view", !isAdmin());
   loadReportedChats();
   if (!isAdmin()) return loadModerator();
+  loadAnalytics();
   refreshMigrate(); loadModHidden(); loadDelRequests(); loadDelLog();
   loadInbox();
   try {
