@@ -20,6 +20,8 @@
     <rect x="0.6" y="2.2" width="3.4" height="19.6" rx="1" fill="#141416"/>
     <rect x="0.6" y="2.2" width="3.4" height="2.2" rx=".8" fill="#D6102B"/><rect x="0.6" y="19.6" width="3.4" height="2.2" rx=".8" fill="#D6102B"/>
   </svg>`;
+  // Side-view line drawing of a 1980s wedge supercar (original artwork) for the page-change sweep
+  const SIDE = `<svg viewBox="0 0 200 52" aria-hidden="true" fill="none" stroke="#D6102B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M6 39 C10 35 22 33.5 34 32.5 L70 29 C76 26.5 84 21 94 18.2 C102 16.4 114 16.2 121 17.6 C134 19.4 152 20.6 170 21.6 L183 22.6 L184.5 36"/> <path d="M6 39 L33 39.5"/> <path d="M33 39.5 C34 28.5 58 28.5 59 39.5"/> <path d="M59 39.5 L138 39.5"/> <path d="M138 39.5 C139 27.8 166 27.8 167 39.5"/> <path d="M167 39.5 L184.5 38"/> <path d="M86 25.2 C91 21.6 97 19.6 104 19 L116 18.8 C119 21 121 23.5 122 26.4"/> <path d="M106 19 L107.5 27"/> <path d="M124 27.5 C130 26.8 136 27 141 28.6"/> <path d="M84 26 L86 38"/> <path d="M168 21.4 L171 9.5 M181 22.4 L183 9"/> <path d="M161 10 L194 7.6"/> <path d="M193.6 7.6 L194.6 14"/> <path d="M36.5 41.5 C40 49 52 49 55.5 41.5" stroke-width="1.6" opacity=".7"/> <path d="M141.5 41.5 C145 49 160 49 163.5 41.5" stroke-width="1.6" opacity=".7"/> </svg>`;
   const el = (cls, html) => { const d = document.createElement("div"); d.className = cls; if (html) d.innerHTML = html; return d; };
 
   // 1) Intro splash — once per browser session
@@ -57,7 +59,7 @@
   let last = page();
   addEventListener("hashchange", () => {
     const now = page(); if (now === last) return; last = now;
-    const s = el("rx-sweep", `<i></i><i></i><i></i><b>${CAR}</b>`);
+    const s = el("rx-sweep", `<i></i><i></i><i></i><b>${SIDE}</b>`);
     document.body.appendChild(s); setTimeout(() => s.remove(), 900);
     const main = document.getElementById("main");
     if (main) { main.classList.remove("rx-enter"); void main.offsetWidth; main.classList.add("rx-enter"); }

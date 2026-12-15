@@ -214,9 +214,9 @@ h2 { font-style: normal; }
 .rx-sweep i:nth-child(1) { top: 36%; }
 .rx-sweep i:nth-child(2) { top: 50%; height: 3px; background: linear-gradient(90deg, transparent, var(--gold)); animation-delay: .05s; }
 .rx-sweep i:nth-child(3) { top: 64%; animation-delay: .1s; }
-.rx-sweep b { position: absolute; top: 50%; left: 0; width: 132px; height: 66px; animation: rx-pass .6s cubic-bezier(.4,0,.6,1) both; }
+.rx-sweep b { position: absolute; top: 50%; left: 0; width: 230px; height: 60px; filter: drop-shadow(0 0 8px rgba(214,16,43,.75)); animation: rx-pass .6s cubic-bezier(.4,0,.6,1) both; }
 @keyframes rx-sweep { to { left: 120%; } }
-@keyframes rx-pass { 0% { opacity: 0; transform: translate3d(-20vw,-50%,0); } 10%, 90% { opacity: 1; } 100% { opacity: 0; transform: translate3d(112vw,-50%,0); } }
+@keyframes rx-pass { 0% { opacity: 0; transform: translate3d(-20vw,-84%,0); } 10%, 90% { opacity: 1; } 100% { opacity: 0; transform: translate3d(112vw,-84%,0); } }
 #main.rx-enter { animation: rx-enter .6s cubic-bezier(.2,.75,.25,1) both; }
 @keyframes rx-enter { from { opacity: .35; transform: translateY(14px); } }
 
