@@ -202,3 +202,15 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
+
+/* Toffano's visitor counter: one tiny beacon per page view to toffanodaryanto.com, no cookies. */
+(function(){try{if(window.__tdv)return;window.__tdv=1;
+  var U='https://toffanodaryanto.com/api/v',last='';
+  function path(){var h=location.hash||'';return location.pathname+(h.indexOf('#/')===0?h.split('?')[0]:'');}
+  function send(){var p=path();if(p===last)return;last=p;var b=JSON.stringify({p:p,r:document.referrer||''});
+    if(navigator.sendBeacon&&navigator.sendBeacon(U,new Blob([b],{type:'text/plain'})))return;
+    try{fetch(U,{method:'POST',body:b,mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain'}});}catch(e){}}
+  ['pushState','replaceState'].forEach(function(k){var o=history[k];if(!o)return;history[k]=function(){var r=o.apply(this,arguments);setTimeout(send,0);return r;};});
+  addEventListener('popstate',send);addEventListener('hashchange',send);
+  if(document.readyState==='complete')send();else addEventListener('load',send);
+}catch(e){}})();
