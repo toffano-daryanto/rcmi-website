@@ -6,3 +6,8 @@ service-account*.json
 data/roster.json
 scripts/node_modules/
 tests/node_modules/
+# secrets: never commit
+.env
+.env.*
+!.env.example
+.dev.vars
