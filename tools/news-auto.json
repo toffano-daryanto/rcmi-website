@@ -1,24 +1,374 @@
 [
  {
-  "brand": "HOT-RACE",
-  "title": "Porsche 911 GT3R (992) EVO McCann No. 8 (2 Versions) HR001001 /",
-  "model": "Porsche 911 GT3R (992) EVO McCann No. 8 (2 Versions) HR001001 /",
+  "brand": "404error",
+  "title": "Nissan R34 (2 Colours)",
+  "model": "Nissan R34 (2 Colours)",
   "scale": "1:64",
   "status": "preorder",
   "releaseDate": "Q1 2027",
   "price": null,
   "link": "",
-  "body": "New 1:64 resin model from HOT-RACE, now open for pre-order.\nColours: Red.\nEstimated release: Q1 2027.\nPhotos: Horizon Diecast.",
+  "body": "New 1:64 resin model from 404error, now open for pre-order.\nColours: Red/Blue.\nEstimated release: Q1 2027.\nPhotos: Horizon Diecast.",
   "imgSrc": [
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/0f67955c277b611302016fcfffa656cf.jpg?v=1795748922",
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/bbb14de62ca27795908965a7f8934cba.jpg?v=1795748925",
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/79b5afa3d814a2ab0878783698e4ef88.jpg?v=1795748926"
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/c70a0d097873937dc0977bd08a9a0e24.jpg?v=1798515566"
   ],
-  "key": "preorder-mechspeed-1-64-porsche-rwb-964-gt-rear-wing-2-colours-copy",
+  "key": "preorder-404error-x-old-school-1-64-nissan-240sx-red-copy",
   "photos": [
-   "/img/news/hot-race-porsche-911-gt3r-992-evo-mccann-no-8-2-versions-hr0-1.jpg",
-   "/img/news/hot-race-porsche-911-gt3r-992-evo-mccann-no-8-2-versions-hr0-2.jpg",
-   "/img/news/hot-race-porsche-911-gt3r-992-evo-mccann-no-8-2-versions-hr0-3.jpg"
+   "/img/news/404error-nissan-r34-2-colours-1.jpg"
+  ]
+ },
+ {
+  "brand": "Sakura Model",
+  "title": "Pagani Zonda Cinque (4 Colours)",
+  "model": "Pagani Zonda Cinque (4 Colours)",
+  "scale": "1:64",
+  "status": "preorder",
+  "releaseDate": "TBA",
+  "price": null,
+  "link": "",
+  "body": "New 1:64 resin model from Sakura Model, now open for pre-order.\nColours: Red/Blue/White.\nPhotos: Horizon Diecast.",
+  "imgSrc": [
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/32a51010559dbab56f56dfa0d039b2c1.jpg?v=1797897075",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/e9dbe92e73531b40a9e1b0557c59ab96.jpg?v=1797897076",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/95b4f25c9cc0ad2ce5b5efb92f1d885d.jpg?v=1797897077"
+  ],
+  "key": "preorder-sakura-model-1-64-pagani-zonda-fantsma-evo-red-carbon-copy",
+  "photos": [
+   "/img/news/sakura-model-pagani-zonda-cinque-4-colours-1.jpg",
+   "/img/news/sakura-model-pagani-zonda-cinque-4-colours-2.jpg",
+   "/img/news/sakura-model-pagani-zonda-cinque-4-colours-3.jpg"
+  ]
+ },
+ {
+  "brand": "Phantom Knight",
+  "title": "Dodge Charger SHIROKAI Modified (2 Colours)",
+  "model": "Dodge Charger SHIROKAI Modified (2 Colours)",
+  "scale": "1:64",
+  "status": "preorder",
+  "releaseDate": "Q4 2026",
+  "price": null,
+  "link": "",
+  "body": "New 1:64 resin model from Phantom Knight, now open for pre-order.\nColours: Black/White.\nEstimated release: Q4 2026.\nPhotos: Horizon Diecast.",
+  "imgSrc": [
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/a65b7f60d94cbbef522e3f71362686a3.jpg?v=1797382494",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/c793fb560c4d1f777c329a78a176bf7a.jpg?v=1797382495",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/63b6edf7042eae57e553182ba1c1a2d9.jpg?v=1797382513"
+  ],
+  "key": "preorder-pantheom-model-1-64-pagani-huayra-codalunga-long-tail-version-3-colours-copy",
+  "photos": [
+   "/img/news/phantom-knight-dodge-charger-shirokai-modified-2-colours-1.jpg",
+   "/img/news/phantom-knight-dodge-charger-shirokai-modified-2-colours-2.jpg",
+   "/img/news/phantom-knight-dodge-charger-shirokai-modified-2-colours-3.jpg"
+  ]
+ },
+ {
+  "brand": "The Laboratory",
+  "title": "DarwinPRO Porsche 992-Turbo DP-Chopin Kits (6 Colours)",
+  "model": "DarwinPRO Porsche 992-Turbo DP-Chopin Kits (6 Colours)",
+  "scale": "1:64",
+  "status": "preorder",
+  "releaseDate": "Q4 2026",
+  "price": null,
+  "link": "",
+  "body": "New 1:64 resin model from The Laboratory, now open for pre-order.\nColours: White/Silver/Blue/Purple/Black.\nEstimated release: Q4 2026.\nPhotos: Horizon Diecast.",
+  "imgSrc": [
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/Aurorapurple.jpg?v=1777205640",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/tb_4e3fdba3-9f04-4671-8d61-b36c1c998996.jpg?v=1777205639",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/tb_58ec7ecb-90df-4b9a-b601-12d53fb0dd97.jpg?v=1777205639"
+  ],
+  "key": "preorder-hh-model-1-18-rolls-royce-cullinan-series-ii-7-colours-copy",
+  "photos": [
+   "/img/news/the-laboratory-darwinpro-porsche-992-turbo-dp-chopin-kits-6--1.jpg",
+   "/img/news/the-laboratory-darwinpro-porsche-992-turbo-dp-chopin-kits-6--2.jpg",
+   "/img/news/the-laboratory-darwinpro-porsche-992-turbo-dp-chopin-kits-6--3.jpg"
+  ]
+ },
+ {
+  "brand": "The Laboratory",
+  "title": "DarwinPRO Porsche 992-Targa DP-Chopin Kits (6 Colours)",
+  "model": "DarwinPRO Porsche 992-Targa DP-Chopin Kits (6 Colours)",
+  "scale": "1:64",
+  "status": "preorder",
+  "releaseDate": "Q4 2026",
+  "price": null,
+  "link": "",
+  "body": "New 1:64 resin model from The Laboratory, now open for pre-order.\nColours: Purple/Blue/White/Black/Silver.\nEstimated release: Q4 2026.\nPhotos: Horizon Diecast.",
+  "imgSrc": [
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/Capture_bab5898c-b004-4e7b-b3cb-4d7bde9fcfb9.jpg?v=1777206076",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/tga_9fdb5d55-b890-4ac0-9d3f-5a8d1b1613ab.jpg?v=1777206043",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/tga.jpg?v=1777206043"
+  ],
+  "key": "preorder-darwinpro-1-64-porsche-992-turbo-dp-chopin-kits-6-colours-copy",
+  "photos": [
+   "/img/news/the-laboratory-darwinpro-porsche-992-targa-dp-chopin-kits-6--1.jpg",
+   "/img/news/the-laboratory-darwinpro-porsche-992-targa-dp-chopin-kits-6--2.jpg",
+   "/img/news/the-laboratory-darwinpro-porsche-992-targa-dp-chopin-kits-6--3.jpg"
+  ]
+ },
+ {
+  "brand": "TRON",
+  "title": "Ferrari 296 GT3 EVO - Verstappen Test Car 3113",
+  "model": "Ferrari 296 GT3 EVO - Verstappen Test Car 3113",
+  "scale": "1:64",
+  "status": "preorder",
+  "releaseDate": "Q1 2027",
+  "price": null,
+  "link": "",
+  "body": "New 1:64 resin model from TRON, now open for pre-order.\nColours: Black.\nEstimated release: Q1 2027.\nPhotos: Horizon Diecast.",
+  "imgSrc": [
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/d891008e1753969fd02560c5092aeeb9.jpg?v=1797028680",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/089a700dc7593873a47a1696f314b3ba.jpg?v=1797028679",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/b2ef50959d88c5d78f00a8218049be1d.jpg?v=1797028681"
+  ],
+  "key": "preorder-tron-1-64-supercar-296gt3-verstappen-livery-2025-nurburgring-langstrecken-serie-9-winner-car-copy",
+  "photos": [
+   "/img/news/tron-ferrari-296-gt3-evo-verstappen-test-car-3113-1.jpg",
+   "/img/news/tron-ferrari-296-gt3-evo-verstappen-test-car-3113-2.jpg",
+   "/img/news/tron-ferrari-296-gt3-evo-verstappen-test-car-3113-3.jpg"
+  ]
+ },
+ {
+  "brand": "MechSpeed",
+  "title": "Porsche 911 GT3 Matte Blue Red Bull Livery",
+  "model": "Porsche 911 GT3 Matte Blue Red Bull Livery",
+  "scale": "1:64",
+  "status": "preorder",
+  "releaseDate": "Q1 2027",
+  "price": null,
+  "link": "",
+  "body": "New 1:64 resin model from MechSpeed, now open for pre-order.\nColours: Blue.\nEstimated release: Q1 2027.\nPhotos: Horizon Diecast.",
+  "imgSrc": [
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/c6742f185f8c61978a203186f41a9a10.jpg?v=1796883583",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/9c7780d1ad3f8776f71677dd5c6375f4.jpg?v=1796883584",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/0d7efb4278aa88c1cdcc77046734bdf8.jpg?v=1796883585"
+  ],
+  "key": "preorder-mechspeed-1-64-porsche-rwb-930-gt-rear-wing-guofeng-national-style-panda-livery-copy",
+  "photos": [
+   "/img/news/mechspeed-porsche-911-gt3-matte-blue-red-bull-livery-1.jpg",
+   "/img/news/mechspeed-porsche-911-gt3-matte-blue-red-bull-livery-2.jpg",
+   "/img/news/mechspeed-porsche-911-gt3-matte-blue-red-bull-livery-3.jpg"
+  ]
+ },
+ {
+  "brand": "HH Model",
+  "title": "Rolls-Royce Spectre (10 Colours)",
+  "model": "Rolls-Royce Spectre (10 Colours)",
+  "scale": "1:64",
+  "status": "preorder",
+  "releaseDate": "Q4 2026",
+  "price": null,
+  "link": "",
+  "body": "New 1:64 resin model from HH Model, now open for pre-order.\nColours: 10 Colours.\nEstimated release: Q4 2026.\nPhotos: Horizon Diecast.",
+  "imgSrc": [
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/29d0bad5c0f951ee250883bb5bb7f728.jpg?v=1796802373",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/2052a81e73b5ed29169ce05a45a14d55.jpg?v=1796802375",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/a1ed45fbd42c95a0be77a899237b5e9c.jpg?v=1796802375"
+  ],
+  "key": "preorder-hh-model-1-64-bmw-f81-m3-touring-4-colours-copy",
+  "photos": [
+   "/img/news/hh-model-rolls-royce-spectre-10-colours-1.jpg",
+   "/img/news/hh-model-rolls-royce-spectre-10-colours-2.jpg",
+   "/img/news/hh-model-rolls-royce-spectre-10-colours-3.jpg"
+  ]
+ },
+ {
+  "brand": "All iin Fanatic",
+  "title": "Q Version Porsche 991.2 (3 Versions)",
+  "model": "Q Version Porsche 991.2 (3 Versions)",
+  "scale": "1:64",
+  "status": "preorder",
+  "releaseDate": "Q1 2027",
+  "price": null,
+  "link": "",
+  "body": "New 1:64 resin model from All iin Fanatic, now open for pre-order.\nColours: Blue/Red/Green.\nEstimated release: Q1 2027.\nPhotos: Horizon Diecast.",
+  "imgSrc": [
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/ef29c00e2a73b9321a6301c89bf86249.jpg?v=1796791167",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/0f57626e82ca59582a6fc03a8829138b.jpg?v=1796791168",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/cec41c59abcbc5a7d8acd1777a60e32e.jpg?v=1796791169"
+  ],
+  "key": "preorder-all-iin-fanatic-1-64-q-version-dududu-gt3-red-bull-livery-2-versions-copy",
+  "photos": [
+   "/img/news/all-iin-fanatic-q-version-porsche-991-2-3-versions-1.jpg",
+   "/img/news/all-iin-fanatic-q-version-porsche-991-2-3-versions-2.jpg",
+   "/img/news/all-iin-fanatic-q-version-porsche-991-2-3-versions-3.jpg"
+  ]
+ },
+ {
+  "brand": "ERAQ",
+  "title": "Ferrari fxxk evo Red",
+  "model": "Ferrari fxxk evo Red",
+  "scale": "1:64",
+  "status": "preorder",
+  "releaseDate": "Q4 2026",
+  "price": null,
+  "link": "",
+  "body": "New 1:64 resin model from ERAQ, now open for pre-order.\nColours: Red.\nEstimated release: Q4 2026.\nPhotos: Horizon Diecast.",
+  "imgSrc": [
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/9dfa9aaa0e758018a3f42577b01271a4.jpg?v=1796789245",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/0ae9367fed79567d8b1b8a78ac460b5f.jpg?v=1796789246",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/97da2434309d3ce665d238b0b7987bef.jpg?v=1796789248"
+  ],
+  "key": "preorder-eraq-1-64-svj-cyber-evo-red-white-copy",
+  "photos": [
+   "/img/news/eraq-ferrari-fxxk-evo-red-1.jpg",
+   "/img/news/eraq-ferrari-fxxk-evo-red-2.jpg",
+   "/img/news/eraq-ferrari-fxxk-evo-red-3.jpg"
+  ]
+ },
+ {
+  "brand": "MINICRAFISMAN",
+  "title": "LB Murciélago (4 Variants)",
+  "model": "LB Murciélago (4 Variants)",
+  "scale": "1:64",
+  "status": "released",
+  "releaseDate": "Out now (Dec 2026)",
+  "price": null,
+  "link": "",
+  "body": "New 1:64 resin model from MINICRAFISMAN, released December 2026.\nColours: Gray/Green/Black/Gold.\nPhotos: Horizon Diecast.",
+  "imgSrc": [
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/Screenshot_2026-12-10_at_16.36.24.png?v=1796938596",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/Screenshot_2026-12-10_at_16.36.16.png?v=1796938596",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/6f3bc9d1b273ca3b6b8d85999ea9ee8c.jpg?v=1796938554"
+  ],
+  "key": "minicrafisman-1-64-lb-murcielago-4-variants",
+  "photos": [
+   "/img/news/minicrafisman-lb-murci-lago-4-variants-1.jpg",
+   "/img/news/minicrafisman-lb-murci-lago-4-variants-2.jpg",
+   "/img/news/minicrafisman-lb-murci-lago-4-variants-3.jpg"
+  ]
+ },
+ {
+  "brand": "WHELART",
+  "title": "Land Rover Discovery 4 Metallic Black H-001H",
+  "model": "Land Rover Discovery 4 Metallic Black H-001H",
+  "scale": "1:64",
+  "status": "preorder",
+  "releaseDate": "Q4 2026",
+  "price": null,
+  "link": "",
+  "body": "New 1:64 resin model from WHELART, now open for pre-order.\nColours: Grey.\nEstimated release: Q4 2026.\nPhotos: Horizon Diecast.",
+  "imgSrc": [
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/6e83638ecf819959c71029a26babc5d5.jpg?v=1796448045"
+  ],
+  "key": "preorder-whelart-1-64-range-rover-sport-metallic-gray-h-002g-copy",
+  "photos": [
+   "/img/news/whelart-land-rover-discovery-4-metallic-black-h-001h-1.jpg"
+  ]
+ },
+ {
+  "brand": "WHELART",
+  "title": "Range Rover Sport Metallic Gray H-002G",
+  "model": "Range Rover Sport Metallic Gray H-002G",
+  "scale": "1:64",
+  "status": "preorder",
+  "releaseDate": "Q4 2026",
+  "price": null,
+  "link": "",
+  "body": "New 1:64 resin model from WHELART, now open for pre-order.\nColours: Grey.\nEstimated release: Q4 2026.\nPhotos: Horizon Diecast.",
+  "imgSrc": [
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/01cdaaa4a8abe9763ae6a6d442f8bd89.jpg?v=1796447878"
+  ],
+  "key": "preorder-whelart-1-64-jaguar-xjr-9-silk-cut-livery-h-005a-copy",
+  "photos": [
+   "/img/news/whelart-range-rover-sport-metallic-gray-h-002g-1.jpg"
+  ]
+ },
+ {
+  "brand": "WHELART",
+  "title": "Jaguar XJR-9 Silk Cut Livery H-005A",
+  "model": "Jaguar XJR-9 Silk Cut Livery H-005A",
+  "scale": "1:64",
+  "status": "preorder",
+  "releaseDate": "Q4 2026",
+  "price": null,
+  "link": "",
+  "body": "New 1:64 resin model from WHELART, now open for pre-order.\nColours: Purple.\nEstimated release: Q4 2026.\nPhotos: Horizon Diecast.",
+  "imgSrc": [
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/5bba733aaf50673344d67c1ab5a63dbb.jpg?v=1796447620",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/95d3da105f49ea42cc35481ee55db702.jpg?v=1796447621",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/d1eb9835e41256a12a1c5f6eb91e656e.jpg?v=1796447622"
+  ],
+  "key": "preorder-whelart-1-64-juguar-xjr-9-silk-cut-livery-h-005a",
+  "photos": [
+   "/img/news/whelart-jaguar-xjr-9-silk-cut-livery-h-005a-1.jpg",
+   "/img/news/whelart-jaguar-xjr-9-silk-cut-livery-h-005a-2.jpg",
+   "/img/news/whelart-jaguar-xjr-9-silk-cut-livery-h-005a-3.jpg"
+  ]
+ },
+ {
+  "brand": "Locarno Model",
+  "title": "Porsche 911 singer PTS Purple Metallic LM64P01L",
+  "model": "Porsche 911 singer PTS Purple Metallic LM64P01L",
+  "scale": "1:64",
+  "status": "released",
+  "releaseDate": "Out now (Dec 2026)",
+  "price": null,
+  "link": "",
+  "body": "New 1:64 resin model from Locarno Model, released December 2026.\nColours: Purple.\nPhotos: Horizon Diecast.",
+  "imgSrc": [
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/1783404279823_1489489937721613__17340_11256da2-5309-4e66-8697-92ba33200878.webp?v=1796682992"
+  ],
+  "key": "locarno-model-1-64-porsche-911-singer-pts-purple-metallic-lm64p01l",
+  "photos": [
+   "/img/news/locarno-model-porsche-911-singer-pts-purple-metallic-lm64p01-1.jpg"
+  ]
+ },
+ {
+  "brand": "Locarno Model",
+  "title": "Porsche 911 singer PTS Moon Brume Blue LM64P01J",
+  "model": "Porsche 911 singer PTS Moon Brume Blue LM64P01J",
+  "scale": "1:64",
+  "status": "released",
+  "releaseDate": "Out now (Dec 2026)",
+  "price": null,
+  "link": "",
+  "body": "New 1:64 resin model from Locarno Model, released December 2026.\nColours: Moon Brume Blue.\nPhotos: Horizon Diecast.",
+  "imgSrc": [
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/1783404202425_16435054055994913__90109_130a9b21-6fbd-4be8-86ab-60c426c92bf0.webp?v=1796683015"
+  ],
+  "key": "locarno-model-1-64-porsche-911-singer-pts-moon-brume-blue-lm64p01j",
+  "photos": [
+   "/img/news/locarno-model-porsche-911-singer-pts-moon-brume-blue-lm64p01-1.jpg"
+  ]
+ },
+ {
+  "brand": "Locarno Model",
+  "title": "Porsche 911 singer PTS Speed Yellow LM64P01I",
+  "model": "Porsche 911 singer PTS Speed Yellow LM64P01I",
+  "scale": "1:64",
+  "status": "released",
+  "releaseDate": "Out now (Dec 2026)",
+  "price": null,
+  "link": "",
+  "body": "New 1:64 resin model from Locarno Model, released December 2026.\nColours: Yellow.\nPhotos: Horizon Diecast.",
+  "imgSrc": [
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/1783404119560_003054726265385277__79500.webp?v=1796682777"
+  ],
+  "key": "locarno-model-1-64-porsche-911singer-pts-speed-yellow-lm64p01i",
+  "photos": [
+   "/img/news/locarno-model-porsche-911-singer-pts-speed-yellow-lm64p01i-1.jpg"
+  ]
+ },
+ {
+  "brand": "HC",
+  "title": "Ferrari F80 Metallic Red",
+  "model": "Ferrari F80 Metallic Red",
+  "scale": "1:64",
+  "status": "preorder",
+  "releaseDate": "Q1 2027",
+  "price": null,
+  "link": "",
+  "body": "New 1:64 resin model from HC, now open for pre-order.\nColours: Red.\nEstimated release: Q1 2027.\nPhotos: Horizon Diecast.",
+  "imgSrc": [
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/0a87dd89b5fddae8f965487276814440.jpg?v=1795744105",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/4c6a094d2f93f51f7dfd7596eab8f285.jpg?v=1795744106",
+   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/ea116213d44616abe28e0b3f5b112b0b.jpg?v=1795744107"
+  ],
+  "key": "preorder-hc-1-18-ferrari-f80-6-colours-copy",
+  "photos": [
+   "/img/news/hc-ferrari-f80-metallic-red-1.jpg",
+   "/img/news/hc-ferrari-f80-metallic-red-2.jpg",
+   "/img/news/hc-ferrari-f80-metallic-red-3.jpg"
   ]
  },
  {
@@ -39,292 +389,6 @@
   "photos": [
    "/img/news/psm-x-tardis-ferrari-296gtb-2-colours-1.jpg",
    "/img/news/psm-x-tardis-ferrari-296gtb-2-colours-2.jpg"
-  ]
- },
- {
-  "brand": "PSM x TARDIS",
-  "title": "Lamborghini SVJ63 “Kobe Purple”",
-  "model": "Lamborghini SVJ63 “Kobe Purple”",
-  "scale": "1:64",
-  "status": "preorder",
-  "releaseDate": "Q2 2027",
-  "price": null,
-  "link": "",
-  "body": "New 1:64 resin model from PSM x TARDIS, now open for pre-order.\nColours: Purple.\nEstimated release: Q2 2027.\nPhotos: Horizon Diecast.",
-  "imgSrc": [
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/9f8c0013b3b61c041c85f10886cab192.png?v=1795582506"
-  ],
-  "key": "preorder-psm-x-gryning-1-64-koenigsegg-jesko-kobe-purple-2-versions-copy",
-  "photos": [
-   "/img/news/psm-x-tardis-lamborghini-svj63-kobe-purple-1.jpg"
-  ]
- },
- {
-  "brand": "PSM x GRYNING",
-  "title": "Koenigsegg JESKO “Kobe Purple” (2 Versions)",
-  "model": "Koenigsegg JESKO “Kobe Purple” (2 Versions)",
-  "scale": "1:64",
-  "status": "preorder",
-  "releaseDate": "Q2 2027",
-  "price": null,
-  "link": "",
-  "body": "New 1:64 resin model from PSM x GRYNING, now open for pre-order.\nColours: Purple.\nEstimated release: Q2 2027.\nPhotos: Horizon Diecast.",
-  "imgSrc": [
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/6b975f18708d1c5ea7ce166fcb3890f1.jpg?v=1795582089",
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/b374d565db9e307a52a7ffd18f21775a.png?v=1795582092"
-  ],
-  "key": "preorder-psm-x-dmy-1-64-zonda-r-peacock-blue-full-carbon-copy",
-  "photos": [
-   "/img/news/psm-x-gryning-koenigsegg-jesko-kobe-purple-2-versions-1.jpg",
-   "/img/news/psm-x-gryning-koenigsegg-jesko-kobe-purple-2-versions-2.jpg"
-  ]
- },
- {
-  "brand": "MerakSpace",
-  "title": "SP3 599+1 Giallo Modena & Charity Auction",
-  "model": "SP3 599+1 Giallo Modena & Charity Auction",
-  "scale": "1:64",
-  "status": "released",
-  "releaseDate": "Out now (Nov 2026)",
-  "price": null,
-  "link": "",
-  "body": "New 1:64 resin model from MerakSpace, released November 2026.\nColours: Yellow Limited 99pcs.\nPhotos: Horizon Diecast.",
-  "imgSrc": [
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/Image_20260413033659_9306_71.jpg?v=1795555386"
-  ],
-  "key": "preorder-merakspace-1-64-sp3-599-1-giallo-modena-charity-auction",
-  "photos": [
-   "/img/news/merakspace-sp3-599-1-giallo-modena-charity-auction-1.jpg"
-  ]
- },
- {
-  "brand": "PSM X HALO",
-  "title": "918 Spyder Matte Silver Martini",
-  "model": "918 Spyder Matte Silver Martini",
-  "scale": "1:64",
-  "status": "released",
-  "releaseDate": "Out now (Nov 2026)",
-  "price": null,
-  "link": "",
-  "body": "New 1:64 resin model from PSM X HALO, released November 2026.\nColours: Silver.\nPhotos: Horizon Diecast.",
-  "imgSrc": [
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/Spyder.webp?v=1795559088"
-  ],
-  "key": "preorder-psm-x-halo-1-64-918-spyder-matte-silver-martini",
-  "photos": [
-   "/img/news/psm-x-halo-918-spyder-matte-silver-martini-1.jpg"
-  ]
- },
- {
-  "brand": "MechSpeed",
-  "title": "Audi RS6 Avant (C7) Wagon DTM Jon Olsson Widebody Modified Matte Green",
-  "model": "Audi RS6 Avant (C7) Wagon DTM Jon Olsson Widebody Modified Matte Green",
-  "scale": "1:64",
-  "status": "released",
-  "releaseDate": "Out now (Nov 2026)",
-  "price": null,
-  "link": "",
-  "body": "New 1:64 resin model from MechSpeed, released November 2026.\nColours: Matte Green.\nPhotos: Horizon Diecast.",
-  "imgSrc": [
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/707859c68a844c3de844a035aa29ef63.jpg?v=1795556730",
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/be886681bd00635eb2779ad815219a5a.jpg?v=1795556726",
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/43b5876a65034fdf1766c27d24f378cc.jpg?v=1795556728"
-  ],
-  "key": "mechspeed-1-64-audi-rs6-avant-c7-wagon-dtm-jon-olsson-widebody-modified",
-  "photos": [
-   "/img/news/mechspeed-audi-rs6-avant-c7-wagon-dtm-jon-olsson-widebody-mo-1.jpg",
-   "/img/news/mechspeed-audi-rs6-avant-c7-wagon-dtm-jon-olsson-widebody-mo-2.jpg",
-   "/img/news/mechspeed-audi-rs6-avant-c7-wagon-dtm-jon-olsson-widebody-mo-3.jpg"
-  ]
- },
- {
-  "brand": "ERAQ x KR",
-  "title": "PANDEM r32 Black Gold",
-  "model": "PANDEM r32 Black Gold",
-  "scale": "1:64",
-  "status": "preorder",
-  "releaseDate": "Q1 2027",
-  "price": null,
-  "link": "",
-  "body": "New 1:64 resin model from ERAQ x KR, now open for pre-order.\nColours: Black/Gold.\nEstimated release: Q1 2027.\nPhotos: Horizon Diecast.",
-  "imgSrc": [
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/6717efa4e4838e87a666fd34bdaf3418.jpg?v=1794563177",
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/d2c1025ab9e1e44797c8bbfb92762c03.jpg?v=1794563180",
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/0395087d3fe41121cd0f236441212708.jpg?v=1794563180"
-  ],
-  "key": "preorder-eraq-x-kr-1-64-pandem-r32-black-gold",
-  "photos": [
-   "/img/news/eraq-x-kr-pandem-r32-black-gold-1.jpg",
-   "/img/news/eraq-x-kr-pandem-r32-black-gold-2.jpg",
-   "/img/news/eraq-x-kr-pandem-r32-black-gold-3.jpg"
-  ]
- },
- {
-  "brand": "MechSpeed",
-  "title": "Nissan GT-R R35 LB Modified LBWK Combat Grey",
-  "model": "Nissan GT-R R35 LB Modified LBWK Combat Grey",
-  "scale": "1:64",
-  "status": "preorder",
-  "releaseDate": "Q1 2027",
-  "price": null,
-  "link": "",
-  "body": "New 1:64 resin model from MechSpeed, now open for pre-order.\nColours: Grey.\nEstimated release: Q1 2027.\nPhotos: Horizon Diecast.",
-  "imgSrc": [
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/445ecad12deeb69f7a7d541981952642.jpg?v=1794557427",
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/5b1c7d3bb698ed49c158fbd379e65435.jpg?v=1794557427",
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/4e3c46d1fdea2903dfdc19f5885a2d12.jpg?v=1794557429"
-  ],
-  "key": "preorder-mechspeed-1-64-nissan-gt-r-r35-lb-modified-lbwk-combat-grey",
-  "photos": [
-   "/img/news/mechspeed-nissan-gt-r-r35-lb-modified-lbwk-combat-grey-1.jpg",
-   "/img/news/mechspeed-nissan-gt-r-r35-lb-modified-lbwk-combat-grey-2.jpg",
-   "/img/news/mechspeed-nissan-gt-r-r35-lb-modified-lbwk-combat-grey-3.jpg"
-  ]
- },
- {
-  "brand": "Tardis x KINZE",
-  "title": "Lamborghini 780-4  Blue Silver Grass",
-  "model": "Lamborghini 780-4  Blue Silver Grass",
-  "scale": "1:64",
-  "status": "preorder",
-  "releaseDate": "Q1 2027",
-  "price": null,
-  "link": "",
-  "body": "New 1:64 resin model from Tardis x KINZE, now open for pre-order.\nColours: Blue.\nEstimated release: Q1 2027.\nPhotos: Horizon Diecast.",
-  "imgSrc": [
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/bfed90256cd312c8cae3ed6929bc5826.jpg?v=1794557137"
-  ],
-  "key": "preorder-tardis-x-kinze-1-64-lamborghini-780-4-blue-silver-grass",
-  "photos": [
-   "/img/news/tardis-x-kinze-lamborghini-780-4-blue-silver-grass-1.jpg"
-  ]
- },
- {
-  "brand": "DMY",
-  "title": "Ferrari 812C Matte Metallic Plum Brown",
-  "model": "Ferrari 812C Matte Metallic Plum Brown",
-  "scale": "1:64",
-  "status": "preorder",
-  "releaseDate": "Q1 2027",
-  "price": null,
-  "link": "",
-  "body": "New 1:64 resin model from DMY, now open for pre-order.\nColours: Brown.\nEstimated release: Q1 2027.\nPhotos: Horizon Diecast.",
-  "imgSrc": [
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/6585bddc1397e33debdead50e3708820.jpg?v=1793814313",
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/d7fbdbd21e484124ac2a219ce1447259.jpg?v=1793814314",
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/4f97f86a0f6435a95462729108343b4a.jpg?v=1793814315"
-  ],
-  "key": "preorder-dmy-1-64-ferrari-812c-matte-metallic-plum-brown",
-  "photos": [
-   "/img/news/dmy-ferrari-812c-matte-metallic-plum-brown-1.jpg",
-   "/img/news/dmy-ferrari-812c-matte-metallic-plum-brown-2.jpg",
-   "/img/news/dmy-ferrari-812c-matte-metallic-plum-brown-3.jpg"
-  ]
- },
- {
-  "brand": "DMY",
-  "title": "Ferrari 812C Tiffany Blue",
-  "model": "Ferrari 812C Tiffany Blue",
-  "scale": "1:64",
-  "status": "preorder",
-  "releaseDate": "Q1 2027",
-  "price": null,
-  "link": "",
-  "body": "New 1:64 resin model from DMY, now open for pre-order.\nColours: Blue.\nEstimated release: Q1 2027.\nPhotos: Horizon Diecast.",
-  "imgSrc": [
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/c94d0acbeed4cff910db81619534dfee.jpg?v=1793814124",
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/8d52d65220c6041f727b3880ee3fd309.jpg?v=1793814125",
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/b910a3b6a7f44aa63bb46e1a8ac60adb.jpg?v=1793814129"
-  ],
-  "key": "preorder-dmy-1-64-ferrari-812c-tiffany-blue",
-  "photos": [
-   "/img/news/dmy-ferrari-812c-tiffany-blue-1.jpg",
-   "/img/news/dmy-ferrari-812c-tiffany-blue-2.jpg",
-   "/img/news/dmy-ferrari-812c-tiffany-blue-3.jpg"
-  ]
- },
- {
-  "brand": "DMY",
-  "title": "Ferrari 250GTO & 599GTO (2 Versions) L001/L002",
-  "model": "Ferrari 250GTO & 599GTO (2 Versions) L001/L002",
-  "scale": "1:64",
-  "status": "preorder",
-  "releaseDate": "Q1 2027",
-  "price": null,
-  "link": "",
-  "body": "New 1:64 resin model from DMY, now open for pre-order.\nColours: White/Silver.\nEstimated release: Q1 2027.\nPhotos: Horizon Diecast.",
-  "imgSrc": [
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/4c3aa6a96c4cde185ff13997c480a468.jpg?v=1793717554",
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/4dcbfc28505ae9307947ed5d77094c20.jpg?v=1793717556",
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/8a2ec439fd6e7e1f7e0048a20f84d36c.jpg?v=1793717557"
-  ],
-  "key": "preorder-dmy-1-64-ferrari-250gto-599gto-2-versions-l001-l002",
-  "photos": [
-   "/img/news/dmy-ferrari-250gto-599gto-2-versions-l001-l002-1.jpg",
-   "/img/news/dmy-ferrari-250gto-599gto-2-versions-l001-l002-2.jpg",
-   "/img/news/dmy-ferrari-250gto-599gto-2-versions-l001-l002-3.jpg"
-  ]
- },
- {
-  "brand": "Guo",
-  "title": "Koenigsegg Jesko Absolut (6 Versions)",
-  "model": "Koenigsegg Jesko Absolut (6 Versions)",
-  "scale": "1:64",
-  "status": "released",
-  "releaseDate": "Out now (Nov 2026)",
-  "price": null,
-  "link": "",
-  "body": "New 1:64 resin model from Guo, released November 2026.\nColours: White/Black/Green Acrylic Base Plus Acrylic Cover with Gift Box.\nPhotos: Horizon Diecast.",
-  "imgSrc": [
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/e0de44ab60094478866eb1943dc506db.jpg?v=1773870136"
-  ],
-  "key": "preorder-guo-1-64-koenigsegg-jesko-absolut-6-versions",
-  "photos": [
-   "/img/news/guo-koenigsegg-jesko-absolut-6-versions-1.jpg"
-  ]
- },
- {
-  "brand": "PSM x DMY",
-  "title": "Zonda r \"Peacock Blue Full Carbon\"",
-  "model": "Zonda r \"Peacock Blue Full Carbon\"",
-  "scale": "1:64",
-  "status": "preorder",
-  "releaseDate": "Q1 2027",
-  "price": null,
-  "link": "",
-  "body": "New 1:64 resin model from PSM x DMY, now open for pre-order.\nColours: Blue.\nEstimated release: Q1 2027.\nPhotos: Horizon Diecast.",
-  "imgSrc": [
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/Screenshot2026-10-31at1.39.40PM.png?v=1793468403",
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/Screenshot2026-10-31at1.38.56PM.png?v=1793468403",
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/Screenshot2026-10-31at1.39.04PM.png?v=1793468402"
-  ],
-  "key": "preorder-psm-x-dmy-1-64-zonda-r-peacock-blue-full-carbon",
-  "photos": [
-   "/img/news/psm-x-dmy-zonda-r-peacock-blue-full-carbon-1.jpg",
-   "/img/news/psm-x-dmy-zonda-r-peacock-blue-full-carbon-2.jpg",
-   "/img/news/psm-x-dmy-zonda-r-peacock-blue-full-carbon-3.jpg"
-  ]
- },
- {
-  "brand": "VMB",
-  "title": "Lamborghini Aventador LP700-4 Iridescent Purple VMB-LP700-4 08 Foshan Exhibition limited",
-  "model": "Lamborghini Aventador LP700-4 Iridescent Purple VMB-LP700-4 08 Foshan Exhibition limited",
-  "scale": "1:64",
-  "status": "preorder",
-  "releaseDate": "Q1 2027",
-  "price": null,
-  "link": "",
-  "body": "New 1:64 resin model from VMB, now open for pre-order.\nColours: Purple.\nEstimated release: Q1 2027.\nPhotos: Horizon Diecast.",
-  "imgSrc": [
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/df18c9f2c0a36b3e8e7644ae55641481.jpg?v=1793127210",
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/6108d195fef9e6042c97f0b1729c10bd.jpg?v=1793127202",
-   "https://cdn.shopify.com/s/files/1/0267/1116/3054/files/d5cf3e6af995847fe4127f1d44b07808.jpg?v=1793127202"
-  ],
-  "key": "preorder-vmb-1-64-lamborghini-aventador-lp700-4-iridescent-purple-vmb-lp700-4-08",
-  "photos": [
-   "/img/news/vmb-lamborghini-aventador-lp700-4-iridescent-purple-vmb-lp70-1.jpg",
-   "/img/news/vmb-lamborghini-aventador-lp700-4-iridescent-purple-vmb-lp70-2.jpg",
-   "/img/news/vmb-lamborghini-aventador-lp700-4-iridescent-purple-vmb-lp70-3.jpg"
   ]
  }
 ]
